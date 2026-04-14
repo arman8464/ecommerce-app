@@ -133,5 +133,5 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ---
 
 <p align="center">
-  Built with ❤️ by [Your Name/Company]
+  Built with ❤️ by Arman Khan
 </p>
